@@ -3,17 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>dan crane. — stay home. out 2 february 2027</title>
-<meta name="description" content="dan crane: ambient electronic hip hop. new album stay home. out 2 february 2027. lead single oh well.">
-<meta property="og:title" content="dan crane. — stay home.">
-<meta property="og:description" content="new album stay home. out 2 february 2027.">
-<meta property="og:image" content="assets/a9.jpg">
+<title>dan crane. — stay home. the single. out 2 february 2027</title>
+<meta name="description" content="dan crane of massive cranes: slow, spoken ambient hip hop from the south of england. new single stay home. out 2 february 2027. the album follows in spring.">
+<link rel="canonical" href="https://massivecranes.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="dan crane.">
+<meta property="og:url" content="https://massivecranes.com/">
+<meta property="og:title" content="dan crane. — stay home. the single. out 2 february 2027">
+<meta property="og:description" content="stay home. the single. out 2 february 2027. the album follows in spring. hear it first, or play the free music tools.">
+<meta property="og:image" content="https://massivecranes.com/epk/assets/og/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="stay home. by dan crane, out 2.2.27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://massivecranes.com/epk/assets/og/og-image.jpg">
 <meta name="theme-color" content="#8a5240">
-<link rel="icon" href="assets/dc-monogram-ink.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/epk/assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"dan crane","alternateName":["massive cranes","dan crane of massive cranes"],"url":"https://massivecranes.com/","image":"https://massivecranes.com/epk/assets/og/og-image.jpg","email":"dan@massivecranes.com","sameAs":["https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y","https://music.apple.com/gb/artist/massive-cranes/1708582738","https://massive-cranes.bandcamp.com","https://soundcloud.com/massive_cranes","https://www.youtube.com/@massive_cranes","https://www.instagram.com/massive_cranes/"]}</script>
+<script src="/stats.js" defer></script>
+<script src="/mini.js" defer></script>
 <style>
+@font-face{font-family:"Jost";font-weight:400 500;font-display:swap;src:url("/epk/assets/fonts/jost-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Jost";font-weight:400 500;font-display:swap;src:url("/epk/assets/fonts/jost-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{--ground:#e8e2d8;--ink:#231a15;--muted:#665c53;--hair:#231a1533;--accent:#8a5240;--concrete:#5e5a55;--panel:#ded7cb;--brick:#8a5240;--paper:#e8e2d8;--dark:#231a15}
 html.night{--ground:#231a15;--ink:#e8e2d8;--muted:#b5aca0;--hair:#e8e2d833;--accent:#c98a72;--concrete:#9a958e;--panel:#2e241e}
 *{box-sizing:border-box}
@@ -164,6 +178,7 @@ blockquote{margin:0;font-size:24px;line-height:32px;font-weight:500}
 .tabs button{font-weight:500;min-height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--ground)}
 [data-part]{display:flex;flex-direction:column;gap:24px}
+[hidden]{display:none!important}
 [data-part][hidden]{display:none}
 .albums{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 24px}
 .album{display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:16px}
@@ -246,20 +261,63 @@ html{scroll-padding-top:110px}
 .v-bottom .btn{padding:0 12px;white-space:nowrap}
 }
 
+
+.cat{text-transform:none}
+.head a.info,.sub .head a.info,.quotes figcaption a,.credit a{display:inline-flex;align-items:center;min-height:44px}
+/* start here */
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.song{display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:16px}
+.song .art{position:relative;aspect-ratio:1/1;background:var(--dark);overflow:hidden}
+.song .art img{width:100%;height:100%;object-fit:cover}
+.song .art iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.song .art button{position:absolute;inset:0;padding:0;border:0;background:none;cursor:pointer}
+.song b{font-size:24px;line-height:30px;font-weight:500}
+.song .why{color:var(--muted)}
+@media (max-width:640px){.start{gap:32px}.song .art{aspect-ratio:16/9}}
+/* crumbs */
+.crumbs-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
+@media (max-width:860px){.crumbs-cols{grid-template-columns:1fr}}
+.mini{border:1px solid var(--hair);padding:24px}
+.mini__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px}
+.mini__title{font-weight:500;font-size:24px;line-height:30px;margin:0}
+.mini__head .soft{color:var(--muted);font-size:15px}
+.mini__grid{display:grid;grid-template-columns:auto repeat(8,minmax(0,1fr));gap:4px;margin:18px 0 20px;align-items:center}
+.mini__lab{font-size:14px;color:var(--muted);padding-right:8px}
+.mini__cell{aspect-ratio:1;width:100%;min-width:0;min-height:32px;padding:0;background:transparent;border:1px solid var(--hair);cursor:pointer}
+.mini__cell[aria-pressed="true"]{background:var(--ink);border-color:var(--ink)}
+.mini__cell.is-now{background:#d39a83;border-color:var(--brick)}
+.mini__cell.is-now[aria-pressed="true"]{background:var(--brick)}
+.mini__bar{display:flex;flex-wrap:wrap;gap:10px}
+.mini__bar .btn{min-height:44px}
+.btn.btn--ink{background:var(--ink);color:var(--ground)}
+.btn.btn--line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.toolcards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair)}
+.toolcards a{display:flex;flex-direction:column;gap:4px;min-height:100%;padding:16px 18px;background:var(--ground)}
+.toolcards a:hover{text-decoration:none;background:var(--panel)}
+.toolcards b{font-weight:500;font-size:18px}
+.toolcards span{font-size:14px;line-height:20px;color:var(--muted)}
+/* live extras */
+.booking{background:var(--panel);padding:32px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.venues{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.venues li{padding:12px 0;border-bottom:1px solid var(--hair);font-size:20px;line-height:28px;font-weight:500}
+.setup{max-width:40em;color:var(--muted)}
+.namel{font-size:15px;line-height:22px;color:var(--muted);max-width:36em}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:13px}.foot nav a,.foot span a,#crumbs p.info a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
 <a class="skip" href="#listen">skip to the music</a>
 
 <header class="top">
-<a href="#top" aria-label="dan crane. home" class="mark"><img class="logo-ink" src="assets/wordmark-ink.svg" alt="dan crane."><img class="logo-paper" src="assets/wordmark-paper.svg" alt="dan crane."></a>
+<a href="/" aria-label="dan crane. home" class="mark"><img class="logo-ink" src="assets/wordmark-ink.svg" alt="dan crane."><img class="logo-paper" src="assets/wordmark-paper.svg" alt="dan crane."></a>
 <nav aria-label="main">
-<a href="#moment">what are you up to?</a>
+<a href="#start" data-when="startHere" hidden>start here.</a>
 <a href="#listen">listen.</a>
 <a href="#watch">watch.</a>
+<a href="https://dancrane78.github.io/crumbs/" class="accent">crumbs.</a>
 <a href="#story">story.</a>
 <a href="#live">live.</a>
-<a href="#archive">discography.</a>
+<a href="/discography/">discography.</a>
 <a href="https://elasticstage.com/carnival">buy records.</a>
 <a href="#industry" class="accent">labels.</a>
 <button type="button" id="theme" class="small">night.</button>
@@ -270,12 +328,13 @@ html{scroll-padding-top:110px}
 <main>
 <section id="top" class="hero">
 <div class="hero-text">
-<p class="info">new album · out 2 february 2027 · everywhere</p>
+<p class="info">the single · out 2 february 2027 · everywhere</p>
 <img class="lockup" src="assets/stayhome-paper.svg" alt="dan crane. stay home.">
 <div class="hero-foot">
-<p class="lede">ten pieces about the house you never leave. the first album under his own name. lead single oh well. out first.</p>
+<p class="lede" data-fact="next.line">stay home. the single. out 2 february. the album follows in spring.</p>
 <div class="row">
-<a class="btn paper" href="#presave">pre-save stay home.</a>
+<a class="btn paper" href="#stay-in">hear it first.</a>
+<a class="btn paper" href="#stay-in" data-presave="stay home." hidden>pre-save stay home.</a>
 <button type="button" class="btn ghost" data-play="0"><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2 L16 9 L4 16 Z" fill="currentColor"/></svg><span>play empty chairs.</span></button>
 </div>
 </div>
@@ -286,6 +345,13 @@ html{scroll-padding-top:110px}
 <section id="house-rules" class="rules">
 <p class="info" id="rule-no">house rules.</p>
 <p class="rule" id="rule-text">sit down.</p>
+</section>
+
+<section id="start" class="reveal block" data-when="startHere" hidden>
+<div class="head ruled"><h2>start here.</h2><p class="info">new here? three songs, in this order</p></div>
+<!--#start-->
+<!-- PLACEHOLDER: three start-here songs, dan to pick. fill startHere in data/releases.js and this section appears. -->
+<!--/start-->
 </section>
 
 <section id="moment" class="reveal block">
@@ -307,29 +373,28 @@ html{scroll-padding-top:110px}
 <div class="platforms">
 <a href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y">spotify.</a>
 <a href="https://music.apple.com/gb/artist/massive-cranes/1708582738">apple music.</a>
-<a href="https://www.youtube.com/channel/UCwCyr7ac9d7xH-7Iu2nacAA">youtube.</a>
+<a href="https://www.youtube.com/@massive_cranes">youtube.</a>
 <a href="https://soundcloud.com/massive_cranes">soundcloud.</a>
 <a href="https://massive-cranes.bandcamp.com">bandcamp.</a>
 <a href="https://www.instagram.com/massive_cranes/">instagram.</a>
 </div>
 <a class="btn solid wide" href="https://elasticstage.com/carnival">vinyl and cd. <span aria-hidden="true">→</span></a>
+<!-- PLACEHOLDER: shop slot. set shop in data/releases.js and it appears. -->
+<a class="btn line wide" href="/" data-fact-href="shop" data-when="shop" hidden>shop. <span aria-hidden="true">→</span></a>
 <div id="presave" class="panel">
-<p class="info">lead single</p>
-<p class="big">oh well.</p>
-<p class="muted">the first song from stay home. pre-save it and it lands in your library on release day.</p>
-<a class="btn solid" href="#presave-link">pre-save oh well.</a>
+<p class="info">the single · 2 february 2027</p>
+<p class="big">stay home.</p>
+<p class="muted">the album follows in spring. join the list and hear it first.</p>
+<a class="btn solid" href="#stay-in" data-presave="stay home." hidden>pre-save stay home.</a>
+<a class="btn line" href="#stay-in">hear it first.</a>
 </div>
 </div>
 </div>
 </section>
 
 <section id="watch" class="reveal block">
-<div class="head ruled"><h2>watch.</h2><a class="info accent" href="https://www.youtube.com/channel/UCwCyr7ac9d7xH-7Iu2nacAA">all videos on youtube →</a></div>
+<div class="head ruled"><h2>watch.</h2><a class="info accent" href="https://www.youtube.com/@massive_cranes">all videos on youtube →</a></div>
 <div class="videos">
-<figure class="video">
-<div class="frame soon"><span>oh well.</span></div>
-<figcaption><b>oh well.</b><span>official video · premieres [date tbc]</span></figcaption>
-</figure>
 <figure class="video">
 <div class="frame" data-yt="Uzf-C0JoiO0">
 <button type="button" class="yt-load" aria-label="play robert frost. video"><img src="assets/b15.jpg" alt="" loading="lazy"><span class="badge"><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2 L16 9 L4 16 Z" fill="currentColor"/></svg></span></button>
@@ -351,6 +416,53 @@ html{scroll-padding-top:110px}
 </div>
 </section>
 
+<section id="crumbs" class="reveal block">
+<div class="head ruled"><h2>crumbs.</h2><a class="info accent" href="https://dancrane78.github.io/crumbs/">all the free music tools →</a></div>
+<div class="crumbs-cols">
+<div class="stack">
+<p class="lede">free music tools, made by dan crane while making the records. nothing to install, nothing to sign up for. try the beat below, then keep going.</p>
+<div class="mini" id="mini">
+        <div class="mini__head"><h3 class="mini__title">boom bap, boom boom bap.</h3><p class="soft">tap the squares, then press play.</p></div>
+        <div class="mini__grid" role="group" aria-label="mini drum machine: kick, snare, hat and clap, eight steps each">
+          <span class="mini__lab" aria-hidden="true">kick</span>
+          <button type="button" class="mini__cell" data-k="bd" aria-pressed="true" aria-label="kick step 1"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="false" aria-label="kick step 2"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="false" aria-label="kick step 3"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="true" aria-label="kick step 4"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="true" aria-label="kick step 5"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="false" aria-label="kick step 6"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="false" aria-label="kick step 7"></button><button type="button" class="mini__cell" data-k="bd" aria-pressed="false" aria-label="kick step 8"></button>
+          <span class="mini__lab" aria-hidden="true">snare</span>
+          <button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 1"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 2"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="true" aria-label="snare step 3"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 4"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 5"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 6"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="true" aria-label="snare step 7"></button><button type="button" class="mini__cell" data-k="sd" aria-pressed="false" aria-label="snare step 8"></button>
+          <span class="mini__lab" aria-hidden="true">hat</span>
+          <button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 1"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 2"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 3"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 4"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 5"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 6"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 7"></button><button type="button" class="mini__cell" data-k="ch" aria-pressed="true" aria-label="hat step 8"></button>
+          <span class="mini__lab" aria-hidden="true">clap</span>
+          <button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 1"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 2"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 3"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 4"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 5"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 6"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="true" aria-label="clap step 7"></button><button type="button" class="mini__cell" data-k="cp" aria-pressed="false" aria-label="clap step 8"></button>
+        </div>
+        <div class="mini__bar">
+          <button type="button" class="btn btn--ink" id="miniPlay" aria-pressed="false">▶ play</button>
+          <button type="button" class="btn btn--line" id="miniClear">clear</button>
+          <a class="btn btn--line" id="miniOpen" href="https://dancrane78.github.io/drums/">keep going in the drum machine →</a>
+        </div>
+      </div>
+<p class="info"><a class="accent" href="https://dancrane78.github.io/crumbs/how/">new here? make a song in seven steps →</a></p>
+</div>
+<!--#tools-->
+<ul class="toolcards">
+<li><a href="https://dancrane78.github.io/drums/"><b>drum machine</b><span>build a beat in seconds and send it as a link.</span></a></li>
+<li><a href="https://dancrane78.github.io/sampler/"><b>sampler</b><span>chop any sound onto sixteen pads and play it.</span></a></li>
+<li><a href="https://dancrane78.github.io/songmaker/"><b>song maker</b><span>arrange your parts into a song and share the mix.</span></a></li>
+<li><a href="https://dancrane78.github.io/bass/"><b>bass maker</b><span>tap a grid, get a bass line. no wrong notes.</span></a></li>
+<li><a href="https://dancrane78.github.io/chords/"><b>chord maker</b><span>pick a mood, get four chords that fit.</span></a></li>
+<li><a href="https://dancrane78.github.io/pads/"><b>pad maker</b><span>shape a big, soft sound and play it on the keys.</span></a></li>
+<li><a href="https://dancrane78.github.io/voice/"><b>voice maker</b><span>record your voice, or the dog, and play it as an instrument.</span></a></li>
+<li><a href="https://dancrane78.github.io/doodle/"><b>melody doodle</b><span>draw a line and it turns into a tune.</span></a></li>
+<li><a href="https://dancrane78.github.io/jam/"><b>jam room</b><span>a band that plays along with what you made.</span></a></li>
+<li><a href="https://dancrane78.github.io/tape/"><b>tape machine</b><span>any song through cassette, vinyl or a 78.</span></a></li>
+<li><a href="https://dancrane78.github.io/fx/"><b>effects pad</b><span>slide a finger and a song echoes and spins, in time.</span></a></li>
+<li><a href="https://dancrane78.github.io/chop/"><b>chop</b><span>cut a loop on the beat and flip the slices.</span></a></li>
+<li><a href="https://dancrane78.github.io/greysunday/"><b>the grey sunday beat machine</b><span>a drum kit made of a skip lid, the kettle and the rain.</span></a></li>
+<li><a href="https://dancrane78.github.io/stage/"><b>dep.</b><span>play your backing tracks live, words on screen.</span></a></li>
+<li><a href="https://dancrane78.github.io/ident/"><b>ident.</b><span>turn a song with timed words into a lyric video.</span></a></li>
+</ul>
+<!--/tools-->
+</div>
+</section>
+
 <section id="story" class="reveal block story">
 <div class="story-pics">
 <figure><img src="assets/a16.jpg" alt="dan crane and o.s.t.r. in a record shop covered in stickers" loading="lazy"><figcaption>dan crane and o.s.t.r.</figcaption></figure>
@@ -359,7 +471,8 @@ html{scroll-padding-top:110px}
 <div class="story-text">
 <h2>story.</h2>
 <p class="lead">dan crane is a writer, rapper and producer from the south of england. ambient electronic hip hop: slow, nothing over 80 bpm, spoken close to the mic.</p>
-<p>he has been on record since the late 1990s. as dan fresh he came up in brighton's lost souls crew, then co-founded skill mega in london in 2004 with reps, dj rod dixon and the polish producer o.s.t.r.: an ep, two albums, guest verses on three o.s.t.r. records, and the sean, dan and rod releases in 2012. in 2021, while dan was in treatment for cancer, they picked it back up: o.s.t.r. sent beats, dan wrote to them between chemo visits. that became monuments (2024), recorded at 123 in peckham with the pianist helen fisher, under the name massive cranes. carnival (2025) with o.s.t.r. and fallen (2025) with observer followed.</p><p>since statues (2026) dan has produced his own records, leading to music to sit down to (july 2026), written and made alone. now the old name is retired. stay home., out 2 february 2027, is the first album as dan crane: snow, a brick semi, pylons, and the small rooms we stay in.</p>
+<p>he has been on record since the late 1990s. as dan fresh he came up in brighton's lost souls crew, then co-founded skill mega in london in 2004 with reps, dj rod dixon and the polish producer o.s.t.r.: an ep, two albums, guest verses on three o.s.t.r. records, and the sean, dan and rod releases in 2012. in 2021, while dan was in treatment for cancer, they picked it back up: o.s.t.r. sent beats, dan wrote to them between chemo visits. that became monuments (2024), recorded at 123 in peckham with the pianist helen fisher, under the name massive cranes. carnival (2025) with o.s.t.r. and fallen (2025) with observer followed.</p><p>since statues (2026) dan has produced his own records, leading to music to sit down to (july 2026), written and made alone. now the old name is retired. stay home., out 2 february 2027, is the first single as dan crane, and the album follows in spring: snow, a brick semi, pylons, and the small rooms we stay in.</p>
+<p class="namel" data-fact="nameLine">dan crane is the person. massive cranes is the name the first four albums came out under, and it's still the name on spotify, apple music and bandcamp. same songs, same man.</p>
 <p class="info">“just be nice to each other, always.” — dan crane</p>
 </div>
 </section>
@@ -374,22 +487,23 @@ html{scroll-padding-top:110px}
 </div>
 <div class="facts">
 <div class="fact"><p class="k">catalogue</p><p class="v">four albums in three years.</p><p class="d">monuments (2024), carnival and fallen (2025), music to sit down to (2026). 39 album tracks, plus singles and the kensal green ep.</p></div>
-<div class="fact"><p class="k">next</p><p class="v">stay home. · 2 feb 2027.</p><p class="d">lead single oh well. full campaign kit, artwork and video plan ready.</p></div>
+<div class="fact"><p class="k">next</p><p class="v">stay home. · 2 feb 2027.</p><p class="d">the single. the album follows in spring 2027. campaign kit, artwork and video plan ready.</p></div>
 <div class="fact"><p class="k">pipeline</p><p class="v">the album after is written.</p><p class="d">ten beats chosen from eighteen, ready to master as one set.</p></div>
 <div class="fact"><p class="k">history</p><p class="v">on record since 1998.</p><p class="d">as dan fresh: lost souls (janomi), skill mega with o.s.t.r. (asfalt, flash fry), sean, dan and rod, and guest verses on o.s.t.r.&#x27;s 7, hollyłódź and ja tu tylko sprzątam, beside tame one and el da sensei.</p></div>
 <div class="fact"><p class="k">the work</p><p class="v">writes, raps, produces.</p><p class="d">self-produced since statues (2026). earlier work co-written with polish producer o.s.t.r.</p></div>
 <div class="fact"><p class="k">press</p><p class="v">eight outlets so far.</p><p class="d">illustrate, dulaxi, bored city, the other side reviews, the indie grid, the real ding, ignite, flex.</p></div>
-<div class="fact"><p class="k">live</p><p class="v">small rooms to big stages.</p><p class="d">london club shows with helen fisher on keys, and on stage with o.s.t.r. to a packed crowd. launch show for stay home. in planning.</p></div>
+<div class="fact"><p class="k">live</p><p class="v">small rooms to big stages.</p><p class="d">ram jam records in kingston, bbc introducing at the engine shed in lincoln, 120 rap fest, and on stage with o.s.t.r. booking now for spring 2027.</p></div>
 </div>
 <div class="cols">
 <div class="stack">
 <p class="info">next album · beats ready now</p>
 <p class="beats">sunny. untitled ab. early night. bobofetid. jetway. rain day. clarihop. schoolsout. helme. afterbath.</p>
-<p class="muted">sync-ready picks: sunny, jetway, early night. private stream on request.</p>
+<p class="muted">sync-ready picks: sunny, jetway, early night. private stream below.</p>
 </div>
 <div class="stack">
-<a class="btn paper wide" href="#epk">download the press kit <span aria-hidden="true">↓</span></a>
-<a class="btn line wide" href="#private-stream">private stream: stay home. <span aria-hidden="true">→</span></a>
+<a class="btn paper wide" href="/epk/">the press kit: bio, quotes, photos <span aria-hidden="true">→</span></a>
+<a class="btn line wide" href="/epk/assets/press/dan-crane-press-pack.zip" download>download the press pack <span aria-hidden="true">↓</span></a>
+<a class="btn line wide" href="https://on.soundcloud.com/HRJBfDT22X4lh7DVgM" data-fact-href="next.privateStream" data-when="privateStream">private stream: stay home. <span aria-hidden="true">→</span></a>
 <a class="btn line wide" href="mailto:dan@massivecranes.com">contact: dan@massivecranes.com <span aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -403,7 +517,7 @@ html{scroll-padding-top:110px}
 <figure><blockquote>“a monument to the strength of friendship, perseverance, and creative expression”</blockquote><figcaption><a href="https://dulaxi.com/massive-cranes-monuments-journey-through-trip-hop-emo-rap-sound/">dulaxi</a></figcaption></figure>
 </div>
 <div class="sub">
-<div class="head"><h3>press photos.</h3><a class="info accent" href="#press-photos">download hi-res photos ↓</a></div>
+<div class="head"><h3>press photos.</h3><a class="info accent" href="/epk/#photos">download hi-res photos →</a></div>
 <div class="grid-photos">
 <button type="button" class="ph lift r45" data-set="press" data-i="0" aria-label="enlarge: dan crane portrait, dark ground"><img src="assets/p3.jpg" alt="dan crane portrait, dark ground" loading="lazy"></button>
 <button type="button" class="ph lift r45" data-set="press" data-i="1" aria-label="enlarge: dan crane portrait, pale ground"><img src="assets/p2.jpg" alt="dan crane portrait, pale ground" loading="lazy"></button>
@@ -433,7 +547,7 @@ html{scroll-padding-top:110px}
 <section id="live" class="reveal block">
 <div class="head ruled"><h2>live.</h2><a class="info accent" href="mailto:dan@massivecranes.com?subject=booking">booking: dan@massivecranes.com →</a></div>
 <div class="live">
-<figure class="lead-ph"><button type="button" class="ph lift tall" data-set="live" data-i="0" aria-label="enlarge: dan crane on a big stage in front of a packed crowd"><img src="assets/b7.jpg" alt="dan crane on a big stage in front of a packed crowd" loading="lazy"></button><figcaption>on stage with o.s.t.r. · [venue, city]</figcaption></figure>
+<figure class="lead-ph"><button type="button" class="ph lift tall" data-set="live" data-i="0" aria-label="enlarge: dan crane on a big stage in front of a packed crowd"><img src="assets/b7.jpg" alt="dan crane on a big stage in front of a packed crowd" loading="lazy"></button><figcaption>on stage with o.s.t.r.</figcaption></figure>
 <div class="live-rest">
 <button type="button" class="ph lift r32" data-set="live" data-i="1" aria-label="enlarge: dan crane live under a neon sign, helen fisher on keys"><img src="assets/b3.jpg" alt="dan crane live under a neon sign, helen fisher on keys" loading="lazy"></button>
 <button type="button" class="ph lift r32" data-set="live" data-i="2" aria-label="enlarge: dan crane and helen fisher on stage against a brick wall"><img src="assets/b4.jpg" alt="dan crane and helen fisher on stage against a brick wall" loading="lazy"></button>
@@ -443,66 +557,53 @@ html{scroll-padding-top:110px}
 <button type="button" class="ph lift r32" data-set="live" data-i="6" aria-label="enlarge: dan crane mid-verse under stage light"><img src="assets/a2.jpg" alt="dan crane mid-verse under stage light" loading="lazy"></button>
 </div>
 </div>
-<div class="show"><p class="date">feb 2027</p><p class="venue">stay home. launch show · london</p><p class="note">[venue and date tbc]</p><a class="btn line" href="#stay-in">get notified</a></div>
-<div class="show"><p class="date">23 jul 2026</p><p class="venue">ram jam records · kingston</p><p class="note">with sunsara · played</p><a class="btn line" href="https://www.ramjamrecords.co.uk/events/23/07/26-sunsara">see the night</a></div>
+<!--#live-->
+<div class="booking"><p class="info">next shows</p><p class="big">booking spring 2027.</p><p class="muted">around the single stay home. and the album in spring. promoters and venues, get in touch. everyone else, join the list and hear about dates first.</p><div class="row"><a class="btn solid" href="mailto:dan@massivecranes.com?subject=booking">dan@massivecranes.com</a><a class="btn line" href="#stay-in">get dates first</a></div></div>
+<div class="cols"><div class="stack"><p class="info">played</p><ul class="venues"><li>ram jam records · kingston</li><li>bbc introducing at the engine shed · lincoln</li><li>120 rap fest</li></ul></div><div class="stack"><p class="info">for promoters</p><!-- PLACEHOLDER: live set-up / tech line (liveSetup in data/releases.js) --><p class="setup">tech spec, stage plot and bookings: <a href="mailto:dan@massivecranes.com?subject=booking">dan@massivecranes.com</a>.</p></div></div>
+<!--/live-->
 </section>
 
 <section id="archive" class="reveal block">
-<div class="head ruled"><h2 class="concrete">earlier releases as massive cranes.</h2><a class="info concrete" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y">the full archive on spotify →</a></div>
+<div class="head ruled"><h2 class="concrete">earlier releases as massive cranes.</h2><a class="info concrete" href="/discography/">every release, with credits →</a></div>
 <div class="tabs" role="group" aria-label="filter the discography">
 <button type="button" data-disc="all" aria-pressed="true">all.</button>
 <button type="button" data-disc="albums" aria-pressed="false">albums and eps.</button>
 <button type="button" data-disc="singles" aria-pressed="false">singles.</button>
 <button type="button" data-disc="fresh" aria-pressed="false">as dan fresh.</button>
 </div>
+<!--#archive-->
 <div data-part="albums">
 <div class="head"><h3>albums and eps.</h3><a class="info accent" href="https://elasticstage.com/carnival">buy on vinyl and cd →</a></div>
 <div class="albums">
-<article class="album">
-<a class="lift" href="https://open.spotify.com/album/5yabsI251rLdfxGSslpkOB"><img src="assets/mtsdt.jpg" alt="music to sit down to. cover" loading="lazy"></a>
-<div><h4><a href="https://open.spotify.com/album/5yabsI251rLdfxGSslpkOB">music to sit down to.</a></h4><p class="meta">24 jul 2026 · 10 tracks · 32 min</p><p class="credit">written and produced by dan crane.</p></div>
-<details><summary>tracklist · 10 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">black dog (intro)</span><span class="d">1:57</span></li><li><span class="n">02</span><span class="t">girl and clown</span><span class="d">3:01</span></li><li><span class="n">03</span><span class="t">walk</span><span class="d">2:51</span></li><li><span class="n">04</span><span class="t">grenades</span><span class="d">3:24</span></li><li><span class="n">05</span><span class="t">john&#x27;s head</span><span class="d">2:48</span></li><li><span class="n">06</span><span class="t">statues</span><span class="d">3:51</span></li><li><span class="n">07</span><span class="t">empty chairs</span><span class="d">3:35</span></li><li><span class="n">08</span><span class="t">bindweeds (feat. lady paradox)</span><span class="d">3:45</span></li><li><span class="n">09</span><span class="t">the wait</span><span class="d">3:37</span></li><li><span class="n">10</span><span class="t">in the middle</span><span class="d">3:39</span></li></ol></details>
-</article>
-<article class="album">
-<a class="lift" href="https://music.apple.com/gb/album/fallen/1831524539"><img src="assets/a7.jpg" alt="fallen. cover" loading="lazy"></a>
-<div><h4><a href="https://music.apple.com/gb/album/fallen/1831524539">fallen.</a></h4><p class="meta">5 sep 2025 · 8 tracks · 26 min</p><p class="credit">massive cranes and observer (mr j of lost souls).</p></div>
-<details><summary>tracklist · 8 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">spilled coffee</span><span class="d">2:48</span></li><li><span class="n">02</span><span class="t">gordons alive</span><span class="d">3:28</span></li><li><span class="n">03</span><span class="t">arc of darkness</span><span class="d">2:58</span></li><li><span class="n">04</span><span class="t">porcelain faces</span><span class="d">3:06</span></li><li><span class="n">05</span><span class="t">daylight saving</span><span class="d">2:29</span></li><li><span class="n">06</span><span class="t">fallen</span><span class="d">3:26</span></li><li><span class="n">07</span><span class="t">everything was gone</span><span class="d">4:12</span></li><li><span class="n">08</span><span class="t">brothers keeper</span><span class="d">3:35</span></li></ol></details>
-</article>
-<article class="album">
-<a class="lift" href="https://music.apple.com/gb/album/carnival/1795334088"><img src="assets/a17.jpg" alt="carnival. cover" loading="lazy"></a>
-<div><h4><a href="https://music.apple.com/gb/album/carnival/1795334088">carnival.</a></h4><p class="meta">8 mar 2025 · 10 tracks · 30 min</p><p class="credit">massive cranes x o.s.t.r.</p></div>
-<details><summary>tracklist · 10 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">somethings missing</span><span class="d">2:25</span></li><li><span class="n">02</span><span class="t">carnival</span><span class="d">3:48</span></li><li><span class="n">03</span><span class="t">my mate mark</span><span class="d">3:19</span></li><li><span class="n">04</span><span class="t">birthday</span><span class="d">2:30</span></li><li><span class="n">05</span><span class="t">grounding out</span><span class="d">2:26</span></li><li><span class="n">06</span><span class="t">this house</span><span class="d">3:14</span></li><li><span class="n">07</span><span class="t">the cut</span><span class="d">3:23</span></li><li><span class="n">08</span><span class="t">sins</span><span class="d">3:51</span></li><li><span class="n">09</span><span class="t">asterisks</span><span class="d">3:05</span></li><li><span class="n">10</span><span class="t">all left unsaid</span><span class="d">2:08</span></li></ol></details>
-</article>
-<article class="album">
-<a class="lift" href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId"><img src="assets/front.jpg" alt="monuments. cover" loading="lazy"></a>
-<div><h4><a href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId">monuments.</a></h4><p class="meta">1 mar 2024 · 11 tracks · 36 min · debut</p><p class="credit">massive cranes x o.s.t.r., with helen fisher.</p></div>
-<details><summary>tracklist · 11 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">the beginning</span><span class="d">4:22</span></li><li><span class="n">02</span><span class="t">monsters</span><span class="d">3:10</span></li><li><span class="n">03</span><span class="t">the heartbeats</span><span class="d">3:13</span></li><li><span class="n">04</span><span class="t">ulcerated wounds</span><span class="d">3:54</span></li><li><span class="n">05</span><span class="t">monuments</span><span class="d">3:20</span></li><li><span class="n">06</span><span class="t">elephants</span><span class="d">3:18</span></li><li><span class="n">07</span><span class="t">joker</span><span class="d">2:24</span></li><li><span class="n">08</span><span class="t">little bits</span><span class="d">3:06</span></li><li><span class="n">09</span><span class="t">robert frost</span><span class="d">2:49</span></li><li><span class="n">10</span><span class="t">shut your mouth</span><span class="d">2:44</span></li><li><span class="n">11</span><span class="t">at sea</span><span class="d">3:40</span></li></ol></details>
-</article>
-<article class="album">
-<a class="lift" href="https://massive-cranes.bandcamp.com/album/kensal-green-ep"><img src="assets/kensal-green.jpg" alt="kensal green ep. cover" loading="lazy"></a>
-<div><h4><a href="https://massive-cranes.bandcamp.com/album/kensal-green-ep">kensal green ep.</a></h4><p class="meta">2025 · 3 tracks · 9 min · on bandcamp</p><p class="credit">massive cranes. bandcamp 7 mar, streaming 4 jul.</p></div>
-<details><summary>tracklist · 3 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">kensal green</span><span class="d">4:00</span></li><li><span class="n">02</span><span class="t">sit back</span><span class="d">2:24</span></li><li><span class="n">03</span><span class="t">that summer</span><span class="d">3:00</span></li></ol></details>
-</article>
+<article class="album"><a class="lift" href="https://open.spotify.com/album/5yabsI251rLdfxGSslpkOB"><img src="/img/releases/music-to-sit-down-to-album.jpg" alt="music to sit down to. cover" loading="lazy"></a><div><h4><a href="https://open.spotify.com/album/5yabsI251rLdfxGSslpkOB">music to sit down to.</a></h4><p class="meta">24 jul 2026 · 10 tracks · 32 min · <span class="cat">MCLP003</span></p><p class="credit">written, rapped and produced by dan crane.</p><p class="credit">bindweeds feat. lady paradox (rebekah watson), who co-wrote it.</p><p class="credit"><a href="https://open.spotify.com/album/5yabsI251rLdfxGSslpkOB">spotify</a> · <a href="https://music.apple.com/gb/album/music-to-sit-down-to/6792583985">apple music</a> · <a href="https://www.deezer.com/album/1033189362">deezer</a></p></div><details><summary>tracklist · 10 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">black dog (intro)</span><span class="d">1:57</span></li><li><span class="n">02</span><span class="t">girl and clown</span><span class="d">3:01</span></li><li><span class="n">03</span><span class="t">walk</span><span class="d">2:51</span></li><li><span class="n">04</span><span class="t">grenades</span><span class="d">3:24</span></li><li><span class="n">05</span><span class="t">john's head</span><span class="d">2:48</span></li><li><span class="n">06</span><span class="t">statues</span><span class="d">3:51</span></li><li><span class="n">07</span><span class="t">empty chairs</span><span class="d">3:35</span></li><li><span class="n">08</span><span class="t">bindweeds (feat. lady paradox)</span><span class="d">3:45</span></li><li><span class="n">09</span><span class="t">the wait</span><span class="d">3:37</span></li><li><span class="n">10</span><span class="t">in the middle</span><span class="d">3:39</span></li></ol></details></article>
+<article class="album"><a class="lift" href="https://open.spotify.com/search/Massive%20Cranes%20Fallen"><img src="/img/releases/fallen-album.jpg" alt="fallen. cover" loading="lazy"></a><div><h4><a href="https://open.spotify.com/search/Massive%20Cranes%20Fallen">fallen.</a></h4><p class="meta">5 sep 2025 · 8 tracks · 26 min</p><p class="credit">massive cranes and observer (mr j of lost souls).</p><p class="credit">gordons alive co-written with observer.</p><p class="credit"><a href="https://music.apple.com/gb/album/fallen/1831524539">apple music</a> · <a href="https://open.spotify.com/search/Massive%20Cranes%20Fallen">spotify</a> · <a href="https://www.deezer.com/album/799883621">deezer</a></p></div><details><summary>tracklist · 8 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">spilled coffee</span><span class="d">2:48</span></li><li><span class="n">02</span><span class="t">gordons alive</span><span class="d">3:28</span></li><li><span class="n">03</span><span class="t">arc of darkness</span><span class="d">2:58</span></li><li><span class="n">04</span><span class="t">porcelain faces</span><span class="d">3:06</span></li><li><span class="n">05</span><span class="t">daylight saving</span><span class="d">2:29</span></li><li><span class="n">06</span><span class="t">fallen</span><span class="d">3:26</span></li><li><span class="n">07</span><span class="t">everything was gone</span><span class="d">4:12</span></li><li><span class="n">08</span><span class="t">brothers keeper</span><span class="d">3:35</span></li></ol></details></article>
+<article class="album"><a class="lift" href="https://music.apple.com/gb/album/kensal-green-ep-single/1819213369"><img src="/img/releases/kensal-green-ep-ep.jpg" alt="kensal green ep. cover" loading="lazy"></a><div><h4><a href="https://music.apple.com/gb/album/kensal-green-ep-single/1819213369">kensal green ep.</a></h4><p class="meta">4 jul 2025 · 3 tracks · 9 min</p><p class="credit">massive cranes. on bandcamp from 7 march 2025, streaming from 4 july 2025.</p><p class="credit"><a href="https://massive-cranes.bandcamp.com/album/kensal-green-ep">bandcamp</a> · <a href="https://music.apple.com/gb/album/kensal-green-ep-single/1819213369">apple music</a> · <a href="https://www.deezer.com/album/768606251">deezer</a></p></div><details><summary>tracklist · 3 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">kensal green</span><span class="d">4:00</span></li><li><span class="n">02</span><span class="t">sit back</span><span class="d">2:24</span></li><li><span class="n">03</span><span class="t">that summer</span><span class="d">3:00</span></li></ol></details></article>
+<article class="album"><a class="lift" href="https://open.spotify.com/search/Massive%20Cranes%20Carnival"><img src="/img/releases/carnival-album.jpg" alt="carnival. cover" loading="lazy"></a><div><h4><a href="https://open.spotify.com/search/Massive%20Cranes%20Carnival">carnival.</a></h4><p class="meta">8 mar 2025 · 10 tracks · 30 min</p><p class="credit">massive cranes x o.s.t.r. words by dan crane, music by o.s.t.r.</p><p class="credit"><a href="https://music.apple.com/gb/album/carnival/1795334088">apple music</a> · <a href="https://open.spotify.com/search/Massive%20Cranes%20Carnival">spotify</a> · <a href="https://www.deezer.com/album/708937271">deezer</a> · <a href="https://elasticstage.com/carnival">vinyl and cd</a></p></div><details><summary>tracklist · 10 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">somethings missing</span><span class="d">2:25</span></li><li><span class="n">02</span><span class="t">carnival</span><span class="d">3:48</span></li><li><span class="n">03</span><span class="t">my mate mark</span><span class="d">3:19</span></li><li><span class="n">04</span><span class="t">birthday</span><span class="d">2:30</span></li><li><span class="n">05</span><span class="t">grounding out</span><span class="d">2:26</span></li><li><span class="n">06</span><span class="t">this house</span><span class="d">3:14</span></li><li><span class="n">07</span><span class="t">the cut</span><span class="d">3:23</span></li><li><span class="n">08</span><span class="t">sins</span><span class="d">3:51</span></li><li><span class="n">09</span><span class="t">asterisks</span><span class="d">3:05</span></li><li><span class="n">10</span><span class="t">all left unsaid</span><span class="d">2:08</span></li></ol></details></article>
+<article class="album"><a class="lift" href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId"><img src="/img/releases/monuments-album.jpg" alt="monuments. cover" loading="lazy"></a><div><h4><a href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId">monuments.</a></h4><p class="meta">2024 · 11 tracks · 36 min · debut</p><p class="credit">words by dan crane, with helen fisher on five. music by o.s.t.r. and helen fisher.</p><p class="credit">recorded at 123 in peckham.</p><p class="credit"><a href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId">spotify</a> · <a href="https://music.apple.com/gb/album/monuments/1730396096">apple music</a> · <a href="https://www.deezer.com/album/545135802">deezer</a></p></div><details><summary>tracklist · 11 tracks</summary><ol class="tl"><li><span class="n">01</span><span class="t">the beginning</span><span class="d">4:22</span></li><li><span class="n">02</span><span class="t">monsters</span><span class="d">3:10</span></li><li><span class="n">03</span><span class="t">the heartbeats</span><span class="d">3:13</span></li><li><span class="n">04</span><span class="t">ulcerated wounds</span><span class="d">3:54</span></li><li><span class="n">05</span><span class="t">monuments</span><span class="d">3:20</span></li><li><span class="n">06</span><span class="t">elephants</span><span class="d">3:18</span></li><li><span class="n">07</span><span class="t">joker</span><span class="d">2:24</span></li><li><span class="n">08</span><span class="t">little bits</span><span class="d">3:06</span></li><li><span class="n">09</span><span class="t">robert frost</span><span class="d">2:49</span></li><li><span class="n">10</span><span class="t">shut your mouth</span><span class="d">2:44</span></li><li><span class="n">11</span><span class="t">at sea</span><span class="d">3:40</span></li></ol></details></article>
 </div>
 </div>
 <div data-part="singles">
-<h3>singles.</h3>
+<h3>singles. 16 since 2023.</h3>
 <div class="singles">
-<a class="single lift" href="https://music.apple.com/gb/album/bindweeds-single/6785922633"><img src="assets/a13.jpg" alt="bindweeds. cover" loading="lazy"><b>bindweeds.</b><span>single · 10 jul 2026 · feat. lady paradox · from music to sit down to</span></a>
-<a class="single lift" href="https://soundcloud.com/massive_cranes"><img src="assets/walk.jpg" alt="walk. cover" loading="lazy"><b>walk.</b><span>single · 2026 · prod. dan crane</span></a>
-<a class="single lift" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y"><img src="assets/girlclown.jpg" alt="girl and clown. cover" loading="lazy"><b>girl and clown.</b><span>single · 2026</span></a>
-<a class="single lift" href="https://open.spotify.com/track/6LSA9DPHTQ8o2WfyZJLGtr"><img src="assets/statues.jpg" alt="statues. cover" loading="lazy"><b>statues.</b><span>single · 2026 · prod. dan crane</span></a>
-<a class="single lift" href="https://www.youtube.com/watch?v=J4LxiQNJ1tk"><img src="assets/a8.jpg" alt="gordons alive. cover" loading="lazy"><b>gordons alive.</b><span>single · 2025 · from fallen</span></a>
-<a class="single lift" href="https://music.apple.com/gb/album/fallen/1831524539"><img src="assets/porcelain.jpg" alt="porcelain faces. cover" loading="lazy"><b>porcelain faces.</b><span>artwork · from fallen · 2025</span></a>
-<a class="single lift" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y"><img src="assets/a14.jpg" alt="the cut. cover" loading="lazy"><b>the cut.</b><span>single · 2025 · x o.s.t.r.</span></a>
-<a class="single lift" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y"><img src="assets/a22.jpg" alt="moving in circles. cover" loading="lazy"><b>moving in circles.</b><span>single · x o.s.t.r.</span></a>
-<a class="single lift" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y"><img src="assets/a23.jpg" alt="moving in circles. cover" loading="lazy"><b>moving in circles.</b><span>big bird version</span></a>
-<a class="single lift" href="https://open.spotify.com/artist/31H2LvdE3eArkCFj9dWu1Y"><img src="assets/a20.jpg" alt="asterisks. cover" loading="lazy"><b>asterisks.</b><span>single · jan 2025 · x o.s.t.r.</span></a>
-<a class="single lift" href="https://soundcloud.com/massive_cranes"><img src="assets/a18.jpg" alt="carnival. cover" loading="lazy"><b>carnival.</b><span>single · 2025 · x o.s.t.r.</span></a>
-<a class="single lift" href="https://www.youtube.com/watch?v=Uzf-C0JoiO0"><img src="assets/b15.jpg" alt="robert frost. cover" loading="lazy"><b>robert frost.</b><span>single · 2023 · from monuments</span></a>
-<a class="single lift" href="https://open.spotify.com/album/7i7ypYHH3qDJDB49tuRwId"><img src="assets/b5.jpg" alt="monsters. cover" loading="lazy"><b>monsters.</b><span>single · 2023 · from monuments</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/bindweeds-single/6785922633"><img src="/img/releases/bindweeds-single.jpg" alt="bindweeds. cover" loading="lazy"><b>bindweeds.</b><span>10 jul 2026 · feat. lady paradox · from music to sit down to</span></a>
+<a class="single lift" href="https://open.spotify.com/track/6LSA9DPHTQ8o2WfyZJLGtr"><img src="/img/releases/statues-single.jpg" alt="statues. cover" loading="lazy"><b>statues.</b><span>13 may 2026 · prod. dan crane · from music to sit down to</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/girl-and-clown-single/1894801800"><img src="/img/releases/girl-and-clown-single.jpg" alt="girl and clown. cover" loading="lazy"><b>girl and clown.</b><span>1 may 2026 · lead single from music to sit down to</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/walk-single/6771704503"><img src="/img/releases/walk-single.jpg" alt="walk. cover" loading="lazy"><b>walk.</b><span>20 feb 2026 · prod. dan crane · from music to sit down to</span></a>
+<a class="single lift" href="https://www.youtube.com/watch?v=J4LxiQNJ1tk"><img src="/img/releases/gordons-alive-single.jpg" alt="gordons alive. cover" loading="lazy"><b>gordons alive.</b><span>22 aug 2025 · with observer · from fallen</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/fallen-single/1817734273"><img src="/img/releases/fallen-single.jpg" alt="fallen. cover" loading="lazy"><b>fallen.</b><span>20 jun 2025 · with observer · title track</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/moving-in-circles-single/1807957095"><img src="/img/releases/moving-in-circles-single.jpg" alt="moving in circles. cover" loading="lazy"><b>moving in circles.</b><span>25 apr 2025 · x o.s.t.r. · also: big bird version, 23 may 2025</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/kensal-green-single/1777459153"><img src="/img/releases/kensal-green-ep-ep.jpg" alt="kensal green. cover" loading="lazy"><b>kensal green.</b><span>28 mar 2025 · title track of the kensal green ep</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/the-cut-single/1788680720"><img src="/img/releases/the-cut-single.jpg" alt="the cut. cover" loading="lazy"><b>the cut.</b><span>14 feb 2025 · x o.s.t.r. · from carnival</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/asterisks-single/1788318718"><img src="/img/releases/asterisks-single.jpg" alt="asterisks. cover" loading="lazy"><b>asterisks.</b><span>24 jan 2025 · x o.s.t.r. · b-side carnival</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/carnival-single/1786477880"><img src="/img/releases/carnival-single.jpg" alt="carnival. cover" loading="lazy"><b>carnival.</b><span>30 dec 2024 · x o.s.t.r. · title track</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/little-bits-single/1710757106"><img src="/img/releases/little-bits-single.jpg" alt="little bits. cover" loading="lazy"><b>little bits.</b><span>4 jan 2024 · from monuments</span></a>
+<a class="single lift" href="https://www.youtube.com/watch?v=Uzf-C0JoiO0"><img src="/img/releases/robert-frost-single.jpg" alt="robert frost. cover" loading="lazy"><b>robert frost.</b><span>16 dec 2023 · from monuments</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/the-beginning-radio-edit-single/1711943546"><img src="/img/releases/the-beginning-radio-edit-single.jpg" alt="the beginning. cover" loading="lazy"><b>the beginning.</b><span>24 nov 2023 · from monuments · released as a radio edit</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/elephants-single/1710729273"><img src="/img/releases/elephants-single.jpg" alt="elephants. cover" loading="lazy"><b>elephants.</b><span>1 nov 2023 · from monuments · also: radio edit, same day</span></a>
+<a class="single lift" href="https://music.apple.com/gb/album/monsters-single/1710318104"><img src="/img/releases/monsters-single.jpg" alt="monsters. cover" loading="lazy"><b>monsters.</b><span>11 oct 2023 · the first massive cranes single · from monuments · also: radio edit, same day</span></a>
 </div>
 </div>
+<!--/archive-->
 <div data-part="fresh" class="fresh-block">
 <h3 class="concrete">before that, as dan fresh. 1998 to 2012.</h3>
 <p class="muted narrow">dan came up in brighton's lost souls crew, then co-founded skill mega in london in 2004 with reps, dj rod dixon and o.s.t.r.: three releases, guest verses on three o.s.t.r. albums next to tame one and el da sensei, and the sean, dan and rod records with rod dixon.</p>
@@ -528,7 +629,7 @@ html{scroll-padding-top:110px}
 <details><summary>tracklist · 5 tracks</summary><ol class="tl"><li><span class="n">06</span><span class="t">perfect city (feat. tame one, dan fresh &amp; reps) · from 7</span><span class="d">3:35</span></li><li><span class="n">07</span><span class="t">po co? (feat. dan fresh &amp; modry) · from hollyłódź</span><span class="d"></span></li><li><span class="n">08</span><span class="t">jestem tylko dzieckiem (feat. dan fresh &amp; el da sensei) · from ja tu tylko sprzątam</span><span class="d"></span></li><li><span class="n">08</span><span class="t">we have all the love · reps, the saga of a peaceful man</span><span class="d"></span></li><li><span class="n">08</span><span class="t">hands in motion ep · metro, with afront and fisz</span><span class="d"></span></li></ol></details>
 </article>
 <article class="album fresh">
-<div><h4><a href="#archive">lost souls.</a></h4><p class="meta">janomi records · brighton · 2002 to 2003</p><p class="credit">the crew dan came up in: reps, mr j, witchdoctor wise, uncle dicky, bijitools, dj reptar and hp.</p></div>
+<div><h4>lost souls.</h4><p class="meta">janomi records · brighton · 2002 to 2003</p><p class="credit">the crew dan came up in: reps, mr j, witchdoctor wise, uncle dicky, bijitools, dj reptar and hp.</p></div>
 <details><summary>tracklist · 2 tracks</summary><ol class="tl"><li><span class="n">02</span><span class="t">scratching the surface (ep)</span><span class="d"></span></li><li><span class="n">03</span><span class="t">5ive ways (ep)</span><span class="d"></span></li></ol></details>
 </article>
 </div>
@@ -536,7 +637,8 @@ html{scroll-padding-top:110px}
 </section>
 
 <section id="stay-in" class="reveal stay">
-<div><h2>stay in.</h2><p>one email a month. hear oh well. a week before release day, and get shows before they go on sale.</p></div>
+<span id="free-song" aria-hidden="true"></span>
+<div><h2>stay in.</h2><p>one email a month. sign up and get an unreleased song free, hear new songs before release day, and get shows before they go on sale.</p></div>
 <form name="stay-in" method="POST" action="https://app.kit.com/forms/10227105/subscriptions" id="signup">
 <label>your email<input type="email" name="email_address" required placeholder="you@example.com" autocomplete="email"></label>
 <button type="submit">join.</button>
@@ -546,9 +648,10 @@ html{scroll-padding-top:110px}
 
 <footer class="foot">
 <img class="logo-ink" src="assets/dc-monogram-ink.svg" alt="dc."><img class="logo-paper" src="assets/dc-monogram-paper.svg" alt="dc.">
-<span>stay home. out 2 february 2027.</span>
-<span>photos: [photographer credit]</span>
-<span>© 2026 dan crane</span>
+<span>stay home. the single. out 2 february 2027.</span>
+<nav aria-label="more"><a href="/links/">links.</a><a href="/discography/">discography.</a><a href="https://dancrane78.github.io/crumbs/">crumbs.</a><a href="/epk/">press kit.</a><a href="mailto:dan@massivecranes.com">dan@massivecranes.com</a></nav>
+<span>press photos by <a href="https://www.instagram.com/lifemediaent/">lifemediaent</a>.</span>
+<span>© 2026 dan crane of massive cranes</span>
 </footer>
 
 <audio id="audio" preload="none"></audio>
@@ -673,6 +776,23 @@ html{scroll-padding-top:110px}
     });
   });
 
+  /* start here: the mp3 plays in the sticky player; the others open their player in place */
+  document.querySelectorAll('.song [data-track]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var i = -1; TRACKS.forEach(function (t, n) { if (('/' + t.src).replace('//', '/') === b.dataset.track) { i = n; } });
+      if (i > -1) { play(i); }
+    });
+  });
+  document.querySelectorAll('.song [data-embed]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.dataset.embed.split(':'), art = b.parentNode, src;
+      if (k[0] === 'spotify') { src = 'https://open.spotify.com/embed/track/' + k[1] + '?utm_source=generator&theme=0'; }
+      else { src = 'https://www.youtube-nocookie.com/embed/' + k[1] + '?autoplay=1&rel=0'; }
+      art.innerHTML = '<iframe src="' + src + '" title="' + esc(b.getAttribute('aria-label').replace(/^play /, '').replace(/ here$/, '')) + '" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+      if (!audio.paused) { audio.pause(); }
+    });
+  });
+
   /* discography filter */
   var tabs = document.querySelectorAll('.tabs button');
   tabs.forEach(function (t) {
@@ -708,7 +828,7 @@ html{scroll-padding-top:110px}
     e.preventDefault();
     var data = new URLSearchParams(new FormData(form)).toString();
     fetch(form.action, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: data })
-      .then(function () { form.innerHTML = '<p class="big">you are in.</p>'; })
+      .then(function () { form.innerHTML = '<p class="big">you are in. check your email.</p>'; if (window.dcCount) { dcCount('signup-home', 'joined the mailing list from the homepage'); } })
       .catch(function () { form.submit(); });
   });
 })();
