@@ -17,7 +17,7 @@ It writes the lists into the pages between `<!--#name-->` and `<!--/name-->` mar
 **Slots that stay hidden until filled in** (marked `PLACEHOLDER` in the data file):
 
 - `next.presaveUrl`: the pre-save buttons for stay home.
-- `startHere`: the three "start here." songs (dan's pick). The section and its nav link appear once all three are filled.
+- `startHere`: the three "start here." songs (dan's picks: girl and clown., walk., elephants.). If any slot is emptied, the section and its nav link hide again.
 - `shop`: a shop link on the homepage and links page.
 - `liveSetup`: a live set-up / tech line for promoters.
 - `liveVideo`: a live clip in the live section.

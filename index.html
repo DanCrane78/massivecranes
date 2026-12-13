@@ -311,7 +311,7 @@ html{scroll-padding-top:110px}
 <header class="top">
 <a href="/" aria-label="dan crane. home" class="mark"><img class="logo-ink" src="assets/wordmark-ink.svg" alt="dan crane."><img class="logo-paper" src="assets/wordmark-paper.svg" alt="dan crane."></a>
 <nav aria-label="main">
-<a href="#start" data-when="startHere" hidden>start here.</a>
+<a href="#start" data-when="startHere">start here.</a>
 <a href="#listen">listen.</a>
 <a href="#watch">watch.</a>
 <a href="https://dancrane78.github.io/crumbs/" class="accent">crumbs.</a>
@@ -347,10 +347,14 @@ html{scroll-padding-top:110px}
 <p class="rule" id="rule-text">sit down.</p>
 </section>
 
-<section id="start" class="reveal block" data-when="startHere" hidden>
+<section id="start" class="reveal block" data-when="startHere">
 <div class="head ruled"><h2>start here.</h2><p class="info">new here? three songs, in this order</p></div>
 <!--#start-->
-<!-- PLACEHOLDER: three start-here songs, dan to pick. fill startHere in data/releases.js and this section appears. -->
+<div class="start">
+<article class="song"><div class="art"><img src="/img/releases/girl-and-clown-single.jpg" alt="" loading="lazy"><button type="button" data-embed="apple:1894801800:1894801801" aria-label="play girl and clown. here"><span class="badge"><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2 L16 9 L4 16 Z" fill="currentColor"/></svg></span></button></div><p class="info">1 · music to sit down to · 2026</p><b>girl and clown.</b><p class="why">the one about the girl, the clown, and sitting down at the end of it.</p></article>
+<article class="song"><div class="art"><img src="/img/releases/walk-single.jpg" alt="" loading="lazy"><button type="button" data-track="/assets/we-walk.mp3" aria-label="play walk. here"><span class="badge"><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2 L16 9 L4 16 Z" fill="currentColor"/></svg></span></button></div><p class="info">2 · music to sit down to · 2026</p><b>walk.</b><p class="why">the one strangers find first.</p></article>
+<article class="song"><div class="art"><img src="/img/releases/elephants-single.jpg" alt="" loading="lazy"><button type="button" data-embed="apple:1710729273:1710729274" aria-label="play elephants. here"><span class="badge"><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2 L16 9 L4 16 Z" fill="currentColor"/></svg></span></button></div><p class="info">3 · monuments · 2024</p><b>elephants.</b><p class="why">where massive cranes started.</p></article>
+</div>
 <!--/start-->
 </section>
 
@@ -787,6 +791,7 @@ html{scroll-padding-top:110px}
     b.addEventListener('click', function () {
       var k = b.dataset.embed.split(':'), art = b.parentNode, src;
       if (k[0] === 'spotify') { src = 'https://open.spotify.com/embed/track/' + k[1] + '?utm_source=generator&theme=0'; }
+      else if (k[0] === 'apple') { src = 'https://embed.music.apple.com/gb/album/' + k[1] + '?i=' + k[2] + '&theme=light'; }
       else { src = 'https://www.youtube-nocookie.com/embed/' + k[1] + '?autoplay=1&rel=0'; }
       art.innerHTML = '<iframe src="' + src + '" title="' + esc(b.getAttribute('aria-label').replace(/^play /, '').replace(/ here$/, '')) + '" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>';
       if (!audio.paused) { audio.pause(); }

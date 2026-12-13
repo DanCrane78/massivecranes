@@ -51,13 +51,14 @@ var DC = {
   // ── START HERE: three songs for someone new ──────────────────
   // play: "mp3" plays in the site's own player; "spotify" or "youtube" plays an embed in the page
   startHere: [
-    // PLACEHOLDER: dan picks these three. fill all three and the "start here." section appears on the homepage;
-    // while any is empty the section and its nav link stay out of the page.
-    // play: "mp3" plays in the site's own player (src: "/assets/....mp3"); "spotify" or "youtube" plays an embed (id: the track or video id)
-    { title: "", from: "", why: "", play: "", src: "", id: "", cover: "" },
-    { title: "", from: "", why: "", play: "", src: "", id: "", cover: "" },
-    { title: "", from: "", why: "", play: "", src: "", id: "", cover: "" },
+    // dan's three picks, in this order. the "why" lines are his words.
+    // play: "mp3" plays in the site's own player (src); "apple" opens an apple music player in the page (id: album id:track id);
+    // "spotify" (id: track id) and "youtube" (id: video id) work the same way.
+    { title: "girl and clown.", from: "music to sit down to · 2026", why: "the one about the girl, the clown, and sitting down at the end of it.", play: "apple", id: "1894801800:1894801801", cover: "/img/releases/girl-and-clown-single.jpg" },
+    { title: "walk.", from: "music to sit down to · 2026", why: "the one strangers find first.", play: "mp3", src: "/assets/we-walk.mp3", cover: "/img/releases/walk-single.jpg" },
+    { title: "elephants.", from: "monuments · 2024", why: "where massive cranes started.", play: "apple", id: "1710729273:1710729274", cover: "/img/releases/elephants-single.jpg" },
   ],
+
   // ── ALBUMS AND EPS (newest first) ────────────────────────────
   // cat: catalogue number (e.g. MCLP003). lyrics: a link to the words. Both hidden while empty.
   albums: [
